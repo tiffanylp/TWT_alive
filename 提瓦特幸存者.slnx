@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="提瓦特幸存者/提瓦特幸存者.vcxproj" Id="2bc99004-fe68-4264-8055-75a389fa6ec5" />
+</Solution>
